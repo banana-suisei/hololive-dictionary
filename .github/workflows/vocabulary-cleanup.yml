@@ -1,0 +1,38 @@
+name: Daily live vocabulary cleanup
+on:
+  schedule:
+    - cron: '17 18 * * *' # 03:17 JST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview changes without pushing
+        type: boolean
+        default: true
+permissions: {}
+concurrency:
+  group: live-vocabulary
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    if: github.repository == 'banana-suisei/hololive-dictionary' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/vocabulary-setup
+      - name: Check baseline, remove expired entries and regenerate
+        run: |
+          npm run generate
+          git diff --exit-code --quiet
+          npm run vocab:cleanup
+          npm run generate
+          git diff --stat >> "$GITHUB_STEP_SUMMARY"
+      - if: github.event_name == 'schedule' || !inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/vocabulary/github.mts cleanup

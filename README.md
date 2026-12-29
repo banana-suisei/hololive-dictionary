@@ -9,6 +9,16 @@ https://user-images.githubusercontent.com/6637993/124358896-5b7e3880-dc5d-11eb-8
 - [Windows](WINDOWS.md)
 - [macOS](MACOS.md)
 
+## 期間限定の単語
+
+配信やライブなどの関連語は、イベント終了日の1か月後まで登録します。終了日が不明な場合は収集日を基準にします。通常の辞書にも含まれるため、期間限定の単語だけを使いたい場合は以下のファイルを選んでください。登録語がない場合は空のファイルになります。
+
+- [Microsoft IME](dictionary/win/ms-ime-dict--live.txt)
+- [Google 日本語入力](dictionary/win/google-ime-dict--live.txt)
+- [macOS](dictionary/mac/mac-ime-dict--live.txt)
+
+[自動更新の設定と運用方法（英語）](docs/live-vocabulary.md)
+
 ## 変換の法則
 
 - 推しマーク - `：`の後に名前またはあだ名で変換

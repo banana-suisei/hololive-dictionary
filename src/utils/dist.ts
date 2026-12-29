@@ -88,7 +88,8 @@ export const dist = (argWordSet: WordSet[], fileName: string) => {
     .join('\n')
     .replace(/〜/g, '～');
 
-  fs.writeFileSync(path.join(__dirname, '..', '..', `WORD_LIST.md`), list);
+  if (fileName === 'all-no-sensitive')
+    fs.writeFileSync(path.join(__dirname, '..', '..', `WORD_LIST.md`), list);
 
   // Mac向け辞書データの書き出し
   const CSV = addHalfWidthPattern(
@@ -127,9 +128,9 @@ export const dist = (argWordSet: WordSet[], fileName: string) => {
     // GoogleIME用に読み仮名（`item[0]`）をカタカナに変換する
     return wordSet
       .map((item) => {
-        item[0] = item[0].replace(/[ぁ-ん]/g, replacer);
+        const yomi = item[0].replace(/[ぁ-ん]/g, replacer);
 
-        return item.join('\t');
+        return [yomi, ...item.slice(1)].join('\t');
       })
       .join('\r\n');
   })();

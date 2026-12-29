@@ -1,0 +1,87 @@
+name: Weekly live vocabulary research
+on:
+  schedule:
+    - cron: '17 19 * * 0' # Monday 04:17 JST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Validate and preview without writing to GitHub
+        type: boolean
+        default: true
+permissions: {}
+concurrency:
+  group: live-vocabulary
+  cancel-in-progress: false
+
+jobs:
+  research:
+    if: github.repository == 'banana-suisei/hololive-dictionary' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions:
+      contents: read
+    outputs:
+      ready: ${{ steps.collect.outputs.ready }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/vocabulary-setup
+      - name: Collect and validate evidence
+        id: collect
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL }}
+          MAX_SEARCHES: ${{ vars.MAX_SEARCHES }}
+          MAX_INPUT_TOKENS: ${{ vars.MAX_INPUT_TOKENS }}
+          MAX_OUTPUT_TOKENS: ${{ vars.MAX_OUTPUT_TOKENS }}
+          MAX_CANDIDATES: ${{ vars.MAX_CANDIDATES }}
+        run: |
+          if [[ -z "$DEEPSEEK_API_KEY" ]]; then
+            echo 'Research inactive. Set DEEPSEEK_API_KEY in Actions secrets.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          node -r ts-node/register/transpile-only scripts/vocabulary/research/controller.ts "$RUNNER_TEMP/vocabulary-report.json"
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+      - if: steps.collect.outputs.ready == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vocabulary-candidates
+          path: ${{ runner.temp }}/vocabulary-report.json
+          if-no-files-found: error
+          retention-days: 1
+
+  review:
+    needs: research
+    if: needs.research.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/vocabulary-setup
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vocabulary-candidates
+          path: ${{ runner.temp }}/candidates
+      - name: Read pending data without checking out the branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/vocabulary/github.mts snapshot
+      - name: Reconcile changes with the latest source and rebuild
+        run: |
+          npm run generate
+          git diff --exit-code --quiet
+          cp "$RUNNER_TEMP/candidates/vocabulary-report.json" "$RUNNER_TEMP/"
+          npm run vocab:publish -- "$RUNNER_TEMP"
+          npm run generate
+          cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Refresh rolling PR
+        if: github.event_name == 'schedule' || !inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/vocabulary/github.mts publish
