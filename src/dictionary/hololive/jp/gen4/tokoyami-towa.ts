@@ -12,5 +12,9 @@ export const tokoyamiTowa: LiverData = {
   ],
   fans: ['常闇眷属', '眷属'],
   twitter: ['@tokoyamitowa'],
-  others: [['ｔｍｔ', 'トワ様マジ天使']],
+  others: [
+    ['しゃいにあー', 'SHINier'],
+    ['とわさま', 'トワ様'],
+    ['ｔｍｔ', 'トワ様マジ天使'],
+  ],
 };

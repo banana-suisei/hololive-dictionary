@@ -1,6 +1,6 @@
 export const ayundaRisu: LiverData = {
   name: ['あゆんだ りす', 'Ayunda Risu'],
-  alias: [],
+  alias: [['あゆんだりす', 'アユンダ・リス']],
   marks: ['🐿'],
   tags: [
     ['#Ayunda_Risu', '一般'],

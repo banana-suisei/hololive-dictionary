@@ -9,5 +9,9 @@ export const otonoseKanade: LiverData = {
   ],
   fans: ['音の勢'],
   twitter: ['@otonosekanade'],
-  others: [['おとのぜい', '音の勢']],
+  others: [
+    ['あいしかけ', 'アイシカケ'],
+    ['あいこにっく', 'iCONiC'],
+    ['おとのぜい', '音の勢'],
+  ],
 };

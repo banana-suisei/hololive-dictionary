@@ -14,4 +14,8 @@ export const koganeiNiko: LiverData = {
   ],
   fans: ['ニコ担'],
   twitter: ['@koganeiniko'],
+  others: [
+    ['にこたん', 'ニコたん'],
+    ['にこたん', 'ニコ担'],
+  ],
 };

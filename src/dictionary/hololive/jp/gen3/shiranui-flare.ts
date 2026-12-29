@@ -13,5 +13,9 @@ export const shiranuiFlare: LiverData = {
   ],
   fans: ['エルフレンド', 'エルフレ'],
   twitter: ['@shiranuiflare', ['@fuu_tan_sub', 'サブアカウント']],
-  others: [['しらけん', 'しら建']],
+  others: [
+    ['しらぬいけんせつ', '不知火建設'],
+    ['しらけん', '不知火建設'],
+    ['しらけん', 'しら建'],
+  ],
 };

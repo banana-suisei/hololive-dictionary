@@ -15,5 +15,9 @@ export const amaneKanata: LiverData = {
   ],
   fans: ['へい民'],
   twitter: ['@amanekanatach'],
-  others: [['へいみん', 'へい民']],
+  others: [
+    ['ろっくおん', 'LOCK ON'],
+    ['へいみん', 'へい民'],
+  ],
+  flags: { isActive: false },
 };

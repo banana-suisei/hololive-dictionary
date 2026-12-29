@@ -14,4 +14,5 @@ export const gawrGura: LiverData = {
   ],
   fans: ['chumbuds'],
   twitter: ['@gawrgura'],
+  flags: { isActive: false },
 };

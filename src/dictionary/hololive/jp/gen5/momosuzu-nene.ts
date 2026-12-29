@@ -17,6 +17,8 @@ export const momosuzuNene: LiverData = {
   fans: ['ねっ子'],
   twitter: ['@momosuzunene', ['@_nenechidayo', 'サブ']],
   others: [
+    ['ねねち', '桃鈴ねね'],
+    ['ねねちそろらいぶ', '花咲く＊ねねねねねねねね超開花！'],
     ['v', 'Vtuべｒ'],
     ['ねっこ', 'ねっ子'],
     ['ねぽらぼ', 'ねぽらぼ'],

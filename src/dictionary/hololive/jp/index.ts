@@ -1,3 +1,5 @@
+import { hololiveJpHoloAn } from './holoan';
+import { hololiveJpAsobimawaritai } from './asobimawaritai';
 import { hololiveJpGamers } from './gamers';
 import { hololiveJpGen0 } from './gen0';
 import { hololiveJpGen1 } from './gen1';
@@ -16,4 +18,6 @@ export const hololiveJp: LiverData[] = [
   ...hololiveJpGen4,
   ...hololiveJpGen5,
   ...hololiveJpGen6,
+  ...hololiveJpAsobimawaritai,
+  ...hololiveJpHoloAn,
 ];

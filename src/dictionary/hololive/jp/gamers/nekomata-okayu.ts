@@ -11,5 +11,9 @@ export const nekomataOkayu: LiverData = {
   sensitiveTags: [['#エロおにぎり', 'R-18アート']],
   fans: ['おにぎりゃー', 'やきおにぎり'],
   twitter: ['@nekomataokayu', ['@MO_OKAYU_GU', 'サブ']],
-  others: [['えかゆ', '絵かゆ']],
+  others: [
+    ['ぺるそにゃ', 'ぺるそにゃ～りすぺくと'],
+    ['ぺるそにゃりすぺくと', 'ぺるそにゃ～りすぺくと'],
+    ['えかゆ', '絵かゆ'],
+  ],
 };

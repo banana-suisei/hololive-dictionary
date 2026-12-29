@@ -17,6 +17,7 @@ export const laplusDarknesss: LiverData = {
   fans: ['ぷらすめいと'],
   twitter: ['@LaplusDarknesss', ['@wagahaida_L', 'サブアカウント']],
   others: [
+    ['ふぁーすとみっしょん', 'First MISSION'],
     ['らぷらす', 'La+'],
     ['ほろっくす', '秘密結社holoX'],
     ['ほろっくす', 'holoX'],

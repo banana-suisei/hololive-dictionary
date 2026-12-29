@@ -7,6 +7,8 @@ export const takanashiKiara: LiverData = {
   ],
   marks: ['🐔'],
   tags: [
+    ['#artsofashes', 'ファンアート'],
+    ['#絵ニックス', 'ファンアート'],
     ['#kfp', '配信タグ(英)'],
     ['#キアライブ', '配信タグ(日)'],
     ['#kfpmemes', 'ミーム'],

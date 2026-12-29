@@ -1,6 +1,9 @@
 export const vestiaZeta: LiverData = {
   name: ['ヴぇすてぃあ ぜーた', 'Vestia Zeta'],
-  alias: [['', '']],
+  alias: [
+    ['べすてぃあぜーた', 'ベスティア・ゼータ'],
+    ['ヴぇすてぃあぜーた', 'ベスティア・ゼータ'],
+  ],
   marks: ['📜'],
   tags: [
     ['#VestiaZeta', '一般'],

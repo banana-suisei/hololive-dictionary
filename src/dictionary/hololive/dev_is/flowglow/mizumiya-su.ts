@@ -13,4 +13,8 @@ export const mizumiyaSu: LiverData = {
   ],
   fans: ['すうりす'],
   twitter: ['@mizumiya_su'],
+  others: [
+    ['おぶざーばー', 'Observer'],
+    ['すうちゃん', '枢ちゃん'],
+  ],
 };

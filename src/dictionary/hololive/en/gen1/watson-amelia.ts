@@ -13,4 +13,5 @@ export const watsonAmelia: LiverData = {
   ],
   fans: ['teamates'],
   twitter: ['@watsonameliaEN'],
+  flags: { isActive: false },
 };

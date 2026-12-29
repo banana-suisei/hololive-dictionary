@@ -3,6 +3,7 @@ export const shirakamiFubuki: LiverData = {
   alias: [['ふぶきんぐ', 'フブキング']],
   marks: ['🌽'],
   tags: [
+    ['#フブキングダム', '配信タグ'],
     ['#絵フブキ', 'ファンアート'],
     ['#フブキch', '生放送'],
     ['#フブ切り', '切り抜き動画'],
@@ -22,6 +23,11 @@ export const shirakamiFubuki: LiverData = {
   fans: ['すこん部'],
   twitter: ['@shirakamifubuki'],
   others: [
+    ['ふぶきんぐ', 'FBKING'],
+    ['ふぶきんぐだむ', 'FBKINGDOM'],
+    ['ふぶみお', 'フブミオ'],
+    ['ふぶみこ', 'フブみこ'],
+    ['ふぶみこめっと', 'フブみこめっと'],
     ['すこんぶ', 'すこん部'],
     ['ばかたれども', 'バカタレ共'],
   ],

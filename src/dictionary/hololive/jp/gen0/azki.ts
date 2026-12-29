@@ -3,6 +3,8 @@ export const azuki: LiverData = {
   alias: [['あずきち']],
   marks: ['⚒️'],
   tags: [
+    ['#AZ歌', '歌'],
+    ['#ぷちあず', '切り抜き'],
     ['#AZKi', '総合'],
     ['#AZKiART', 'ファンアート'],
     ['#あずきんち', '自宅生放送（通常）'],
@@ -17,5 +19,5 @@ export const azuki: LiverData = {
   ],
   fans: ['開拓者'],
   twitter: ['@AZKi_VDiVA'],
-  others: [],
+  others: [['でぱーちゃー', 'Departure']],
 };
