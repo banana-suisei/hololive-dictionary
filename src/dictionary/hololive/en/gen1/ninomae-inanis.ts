@@ -13,7 +13,7 @@ export const ninomaeInanis: LiverData = {
     ['#inART', 'ファンアート(英)'],
     ['#いなート', 'ファンアート(日)'],
   ],
-  fans: ['Takodachi'],
+  fans: ['Tentacult', 'Takodachi'],
   twitter: ['@ninomaeinanis'],
   others: [['いなーと', 'いなート']],
 };

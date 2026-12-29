@@ -19,6 +19,7 @@ export const takaneLui: LiverData = {
   fans: ['ルイ友'],
   twitter: ['@takanelui'],
   others: [
+    ['りべりおん', 'REBELLION'],
     ['まったかね', 'まっ鷹嶺'],
     ['まったかね', '待っ鷹嶺'],
   ],

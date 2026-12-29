@@ -10,4 +10,5 @@ export const sakamataChloe: LiverData = {
   fans: ['飼育員'],
   twitter: ['@sakamatachloe'],
   others: [['くろたん', 'クロたん']],
+  flags: { isActive: false },
 };

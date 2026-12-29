@@ -1,6 +1,6 @@
 export const moonaHoshinova: LiverData = {
   name: ['むーな ほしのヴぁ', 'Moona Hoshinova'],
-  alias: [],
+  alias: [['むーなほしのヴぁ', 'ムーナ・ホシノヴァ']],
   marks: ['🔮'],
   tags: [
     ['#Moona_Hoshinova', '全般'],

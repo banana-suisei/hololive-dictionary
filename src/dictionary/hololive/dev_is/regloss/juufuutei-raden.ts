@@ -13,5 +13,8 @@ export const juufuuteiRaden: LiverData = {
   ],
   fans: ['でん同士'],
   twitter: ['@juufuuteiraden'],
-  others: [['でんどうし', 'でん同士']],
+  others: [
+    ['まいたけだんす', 'まいたけダンス'],
+    ['でんどうし', 'でん同士'],
+  ],
 };

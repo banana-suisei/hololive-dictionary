@@ -1,6 +1,6 @@
 export const kaelaKovalskia: LiverData = {
   name: ['かえら こヴぁるすきあ', 'Kaela Kovalskia'],
-  alias: [['', '']],
+  alias: [['かえらこヴぁるすきあ', 'カエラ・コヴァルスキア']],
   marks: ['🔨'],
   tags: [
     ['#KaelaKovalskia', '一般'],
@@ -11,6 +11,6 @@ export const kaelaKovalskia: LiverData = {
     ['#ElaOnDuty', 'League Streams'],
     ['#Kaelaboration', 'Heart-to-heart Stream'],
   ],
-  fans: ['PEMALOE'],
+  fans: ['Pemaloe', 'PEMALOE'],
   twitter: ['@kaelakovalskia'],
 };

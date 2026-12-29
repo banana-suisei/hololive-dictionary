@@ -17,4 +17,5 @@ export const hiodoshiAo: LiverData = {
     ['ひょっとこ', '火男'],
     ['りぐろす', 'ReGLOSS'],
   ],
+  flags: { isActive: false },
 };

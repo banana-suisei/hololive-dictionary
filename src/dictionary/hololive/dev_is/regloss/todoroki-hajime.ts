@@ -11,5 +11,9 @@ export const todorokiHajime: LiverData = {
   ],
   fans: ['真っす組'],
   twitter: ['@todoroki_hajime'],
-  others: [['まっすぐみ', '真っす組']],
+  others: [
+    ['かいえんすぺくたくる', '怪宴スペクタクル'],
+    ['ぶんぶんばんちょー', 'ぶんぶん番長'],
+    ['まっすぐみ', '真っす組'],
+  ],
 };

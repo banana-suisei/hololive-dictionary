@@ -15,4 +15,5 @@ export const ceresFauna: LiverData = {
   fans: ['Saplings'],
   twitter: ['@ceresfauna'],
   others: [],
+  flags: { isActive: false },
 };

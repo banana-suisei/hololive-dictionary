@@ -20,6 +20,9 @@ export const usadaPekora: LiverData = {
   fans: ['野うさぎ同盟', '野うさぎ'],
   twitter: ['@usadapekora', ['@uraakapeko', 'うさぎの裏垢']],
   others: [
+    ['ぺこヴぃヴぃ', 'ぺこヴィヴィ'],
+    ['ぺこびび', 'ぺこヴィヴィ'],
+    ['ぺこまり', 'ぺこマリ'],
     ['うさけん', '兎建'],
     ['うさけん', '兎田建設'],
   ],

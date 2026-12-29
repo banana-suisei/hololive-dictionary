@@ -1,6 +1,6 @@
 export const anyaMelfissa: LiverData = {
   name: ['あーにゃ めるふぃっさ', 'Anya Melfissa'],
-  alias: [],
+  alias: [['あーにゃめるふぃっさ', 'アーニャ・メルフィッサ']],
   marks: ['🍂'],
   tags: [
     ['#Anya_Melfissa', '一般'],

@@ -16,6 +16,10 @@ export const houshouMarine: LiverData = {
   fans: ['宝鐘の一味'],
   twitter: ['@houshoumarine'],
   others: [
+    ['あほい', 'Ahoy!!'],
+    ['きみたちみんなぱいれーつ', 'キミたちみんなパイレーツ♡'],
+    ['ぱいぱいかめん', 'パイパイ仮面'],
+    ['びしょぱい', '美少女無罪♡パイレーツ'],
     ['あほい', 'Ahoy'],
     ['まざい', '魔剤'],
   ],

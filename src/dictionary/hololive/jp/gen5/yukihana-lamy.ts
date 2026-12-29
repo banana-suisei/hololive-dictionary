@@ -3,6 +3,7 @@ export const yukihanaLamy: LiverData = {
   alias: [['らみい']],
   marks: ['☃️'],
   tags: [
+    ['#らみあーと', 'ファンアート'],
     ['#雪花ラミィ', '一般'],
     ['#らみらいぶ', '生放送'],
     ['#LamyArt', 'ファンアート'],

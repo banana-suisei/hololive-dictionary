@@ -1,6 +1,6 @@
 export const kureijiOllie: LiverData = {
   name: ['くれいじー おりー', 'Kureiji Ollie'],
-  alias: [],
+  alias: [['くれいじーおりー', 'クレイジー・オリー']],
   marks: ['🧟‍♀️'],
   tags: [
     ['#Kureiji_Ollie', '一般'],

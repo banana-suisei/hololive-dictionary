@@ -1,0 +1,30 @@
+export const elizabethRoseBloodflame: LiverData = {
+  name: ['えりざべす ろーず ぶらっどふれいむ', 'エリザベス ローズ ブラッドフレイム'],
+  alias: [
+    ['えりざべすろーずぶらっどふれいむ', 'Elizabeth Rose Bloodflame'],
+    ['えりざべすろーずぶらっどふれいむ', 'エリザベス・ローズ・ブラッドフレイム'],
+    ['えりざべす', 'Elizabeth'],
+    ['ろーず', 'Rose'],
+    ['ぶらっどふれいむ', 'Bloodflame'],
+    ['りず', 'Liz'],
+    ['りず', 'リズ'],
+    ['ｅｒｂ', 'ERB'],
+    ['えりざべすろーずぶらっどふれーむ', 'エリザベス・ローズ・ブラッドフレイム'],
+  ],
+  marks: ['💄'],
+  tags: [
+    ['#BloodflameLive', '配信タグ'],
+    ['#BloodflameArt', 'ファンアート'],
+    '#BloodflameTunes',
+    '#BloodflameHub',
+    '#BloodflameClips',
+    '#BloodflameJests',
+  ],
+  fans: ['Rosarians'],
+  twitter: ['@ERBloodflame'],
+  others: [
+    ['すーぱーのヴぁすーぱーがーる', 'SUPERNOVA SUPER GIRL'],
+    ['れねげーど', 'RENEGADE'],
+    ['ろざりあんず', 'Rosarians'],
+  ],
+};

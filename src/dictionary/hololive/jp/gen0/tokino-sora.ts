@@ -3,6 +3,7 @@ export const tokinoSora: LiverData = {
   alias: [['そらちゃん'], ['ときのそら', '時乃そら'], ['ときの', '時乃']],
   marks: ['🐻💿'],
   tags: [
+    ['#そらArt', 'ファンアート'],
     ['#ときのそら', '一般'],
     ['#soraArt', 'ファンアート'],
     ['#ときのそら生放送', '生放送'],
@@ -19,4 +20,8 @@ export const tokinoSora: LiverData = {
   ],
   fans: ['そらとも'],
   twitter: ['@tokino_sora'],
+  others: [
+    ['えぶりでいおぶらいと', 'Everyday of Light'],
+    ['どりーむずいんもーしょん', 'Dreams in Motion'],
+  ],
 };

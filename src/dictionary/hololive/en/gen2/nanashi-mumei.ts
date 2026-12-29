@@ -17,4 +17,5 @@ export const nanashiMumei: LiverData = {
   fans: ['Hoomans'],
   twitter: ['@nanashimumei_en'],
   others: [],
+  flags: { isActive: false },
 };

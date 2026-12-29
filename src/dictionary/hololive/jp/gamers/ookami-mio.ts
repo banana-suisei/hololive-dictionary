@@ -16,5 +16,9 @@ export const ookamiMio: LiverData = {
   ],
   fans: ['みおーんファミリー', 'ミオファ'],
   twitter: ['@ookamimio', ['@ookamimio_sab', '日常']],
-  others: [['みおーんえ', 'みおーん絵']],
+  others: [
+    ['みおしゃ', 'ミオしゃ'],
+    ['あわーすぱーくる', 'Our Sparkle'],
+    ['みおーんえ', 'みおーん絵'],
+  ],
 };

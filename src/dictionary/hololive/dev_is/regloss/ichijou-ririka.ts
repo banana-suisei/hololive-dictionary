@@ -13,5 +13,8 @@ export const ichijouRirika: LiverData = {
   sensitiveTags: [['#いちじょーのひみつ', 'R-18アート']],
   fans: ['秘書見習い'],
   twitter: ['@ichijouririka'],
-  others: [],
+  others: [
+    ['かみつもどらどらでんせつ', '神ツモ☆ドラドラ伝説'],
+    ['げんかいめし', '限界飯'],
+  ],
 };

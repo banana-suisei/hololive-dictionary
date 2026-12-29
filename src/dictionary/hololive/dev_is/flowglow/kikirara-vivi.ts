@@ -1,7 +1,10 @@
 export const kikiraraVivi: LiverData = {
   name: ['ききらら ヴぃヴぃ', '綺々羅々 ヴィヴィ'],
-  alias: [],
-  marks: ['	💅✨'],
+  alias: [
+    ['びび', 'ヴィヴィ'],
+    ['ききららびび', '綺々羅々ヴィヴィ'],
+  ],
+  marks: ['💅✨'],
   tags: [
     ['#綺々羅々ヴィヴィ', '一般タグ'],
     ['#ヴィヴィライブ', '配信タグ'],
@@ -14,4 +17,8 @@ export const kikiraraVivi: LiverData = {
   ],
   fans: ['vivid', 'ヴィヴィット'],
   twitter: ['@kikiraravivi'],
+  others: [
+    ['びびっどきゅーと', 'ビビッドキュート'],
+    ['ヴぃヴぃっどきゅーと', 'ビビッドキュート'],
+  ],
 };

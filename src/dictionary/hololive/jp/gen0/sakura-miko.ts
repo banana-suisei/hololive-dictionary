@@ -22,6 +22,10 @@ export const sakuraMiko: LiverData = {
   fans: ['35P', 'みこぴー'],
   twitter: ['@sakuramiko35', ['@mikochisub', 'サブアカウント']],
   others: [
+    ['みこめっと', 'miComet'],
+    ['みこすば', 'みこスバ'],
+    ['みこち', 'さくらみこ'],
+    ['ぶるーみんぐぱれーど', 'Blooming Parade!!'],
     ['みこぴー', '35P'],
     ['ほぐちらいぶ', 'ホ口ライブ'],
     ['ぎょりのふ', '漁夫の利'],

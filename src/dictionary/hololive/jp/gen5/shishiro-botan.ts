@@ -11,5 +11,9 @@ export const shishiroBotan: LiverData = {
   ],
   fans: ['SSRB', 'ししろぼ団'],
   twitter: ['@shishirobotan'],
-  others: [['たいば', '大葉']],
+  others: [
+    ['ししろはい', '獅白杯'],
+    ['ししろん', '獅白ぼたん'],
+    ['たいば', '大葉'],
+  ],
 };

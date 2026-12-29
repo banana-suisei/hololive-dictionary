@@ -10,4 +10,9 @@ export const isakiRiona: LiverData = {
   ],
   fans: ['響咲連合'],
   twitter: ['@isakiriona'],
+  others: [
+    ['りんぐまいねーむ', 'Ring my name'],
+    ['りばーばれいと', 'Reverberate'],
+    ['いさきれんごう', '響咲連合'],
+  ],
 };

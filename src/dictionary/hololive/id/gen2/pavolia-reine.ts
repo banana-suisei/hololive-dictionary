@@ -1,6 +1,6 @@
 export const pavoliaReine: LiverData = {
   name: ['ぱヴぉりあ れいね', 'Pavolia Reine'],
-  alias: [],
+  alias: [['ぱヴぉりあれいね', 'パヴォリア・レイネ']],
   marks: ['🦚'],
   tags: [
     ['#Pavolia_Reine', '一般'],

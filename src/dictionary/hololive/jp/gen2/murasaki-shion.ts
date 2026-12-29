@@ -19,4 +19,5 @@ export const murasakiShion: LiverData = {
     ['しおっこ', '塩っ子'],
     ['しりゅうぐみ', '紫龍組'],
   ],
+  flags: { isActive: false },
 };

@@ -1,6 +1,6 @@
 export const koboKanaeru: LiverData = {
   name: ['こぼ かなえる', 'Kobo Kanaeru'],
-  alias: [['', '']],
+  alias: [['こぼかなえる', 'こぼ・かなえる']],
   marks: ['☔'],
   tags: [
     ['#KoboKanaeru', '一般'],
